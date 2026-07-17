@@ -55,7 +55,7 @@ A spritesheet do jogo não segue uma grade perfeitamente uniforme, então os ret
 
 ## 🚀 Como rodar
 
-Baixe a versão mais recente na aba [**Releases**](https://github.com/Asutsuo/MineSweeper/releases) do repositório, extraia o arquivo e execute o executável do jogo.
+Baixe a versão mais recente na aba [**Releases**](https://github.com/Asutsuo/Minesweeper-MonoGame/releases) do repositório, extraia o arquivo e execute o executável do jogo.
 
 Ou abra a solução (`.sln`) diretamente no Visual Studio e rode com `F5`.
 
