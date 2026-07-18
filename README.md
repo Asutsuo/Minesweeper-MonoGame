@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/MonoGame-e73c3e?style=for-the-badge&logo=monogame&logoColor=white" />
-  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/status-Finalizado-yellow?style=for-the-badge" />
 </p>
 
 <p align="center">
